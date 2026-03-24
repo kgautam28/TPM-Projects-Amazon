@@ -1,0 +1,585 @@
+[
+  {
+    "id": "P001",
+    "name": "KnightWatch Platform",
+    "owner": "Gautam Katta",
+    "org": "Digital Org",
+    "description": "Real-time health monitoring for 800+ Tier-1 services across 60+ orgs",
+    "health_score": 71,
+    "status": "AT_RISK",
+    "risk_tier": "MEDIUM",
+    "start_date": "2025-08-10T23:24:51.085664",
+    "end_date": "2026-08-02T23:24:51.085664",
+    "milestones": [
+      {
+        "id": "P001-M01",
+        "name": "PRD Approved",
+        "due_date": "2026-02-11T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "SDE-III",
+        "completion_pct": 100
+      },
+      {
+        "id": "P001-M02",
+        "name": "Rollout",
+        "due_date": "2026-04-24T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "PM",
+        "completion_pct": 28
+      },
+      {
+        "id": "P001-M03",
+        "name": "Pilot",
+        "due_date": "2026-05-15T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "Eng Lead",
+        "completion_pct": 45
+      },
+      {
+        "id": "P001-M04",
+        "name": "Exec Review",
+        "due_date": "2025-12-31T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "PM",
+        "completion_pct": 100
+      },
+      {
+        "id": "P001-M05",
+        "name": "Pilot",
+        "due_date": "2026-07-14T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-II",
+        "completion_pct": 33
+      }
+    ],
+    "risks": [
+      {
+        "id": "P001-R01",
+        "title": "Regulatory approval pending",
+        "category": "Compliance",
+        "likelihood": "CRITICAL",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P001-R02",
+        "title": "Dependency on Team X",
+        "category": "Schedule",
+        "likelihood": "HIGH",
+        "impact": "MEDIUM",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P001-R03",
+        "title": "Scope creep \u2014 requirements expanding",
+        "category": "Scope",
+        "likelihood": "MEDIUM",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      }
+    ],
+    "team_size": 38,
+    "orgs_involved": 5,
+    "services_impacted": 246,
+    "weekly_update": "Week ending Mar 22: Progress on track. 1 milestones completed this sprint.",
+    "budget_consumed_pct": 34
+  },
+  {
+    "id": "P002",
+    "name": "ORR Automation Suite",
+    "owner": "Gautam Katta",
+    "org": "Alexa",
+    "description": "Operational readiness review automation reducing manual review by 85%",
+    "health_score": 60,
+    "status": "BLOCKED",
+    "risk_tier": "HIGH",
+    "start_date": "2025-10-13T23:24:51.085664",
+    "end_date": "2026-12-03T23:24:51.085664",
+    "milestones": [
+      {
+        "id": "P002-M01",
+        "name": "PRD Approved",
+        "due_date": "2026-06-22T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "PM",
+        "completion_pct": 52
+      },
+      {
+        "id": "P002-M02",
+        "name": "PRD Approved",
+        "due_date": "2026-01-15T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "TPM",
+        "completion_pct": 100
+      },
+      {
+        "id": "P002-M03",
+        "name": "Pilot",
+        "due_date": "2026-04-21T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "Eng Lead",
+        "completion_pct": 44
+      },
+      {
+        "id": "P002-M04",
+        "name": "Pilot",
+        "due_date": "2026-04-16T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "Eng Lead",
+        "completion_pct": 54
+      },
+      {
+        "id": "P002-M05",
+        "name": "Security Review",
+        "due_date": "2026-05-08T23:24:51.085664",
+        "status": "AT_RISK",
+        "owner": "TPM",
+        "completion_pct": 77
+      },
+      {
+        "id": "P002-M06",
+        "name": "Beta Launch",
+        "due_date": "2026-02-25T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "TPM",
+        "completion_pct": 100
+      },
+      {
+        "id": "P002-M07",
+        "name": "Alpha Launch",
+        "due_date": "2026-04-23T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-II",
+        "completion_pct": 11
+      },
+      {
+        "id": "P002-M08",
+        "name": "Design Doc",
+        "due_date": "2026-01-01T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "SDE-II",
+        "completion_pct": 100
+      }
+    ],
+    "risks": [
+      {
+        "id": "P002-R01",
+        "title": "Dependency on Team X",
+        "category": "Schedule",
+        "likelihood": "HIGH",
+        "impact": "MEDIUM",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P002-R02",
+        "title": "Regulatory approval pending",
+        "category": "Compliance",
+        "likelihood": "CRITICAL",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P002-R03",
+        "title": "API partner integration delay",
+        "category": "External",
+        "likelihood": "HIGH",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P002-R04",
+        "title": "Key engineer leaving",
+        "category": "Resource",
+        "likelihood": "HIGH",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      }
+    ],
+    "team_size": 39,
+    "orgs_involved": 2,
+    "services_impacted": 681,
+    "weekly_update": "Week ending Mar 22: Progress on track. 2 milestones completed this sprint.",
+    "budget_consumed_pct": 82
+  },
+  {
+    "id": "P003",
+    "name": "CORD Service Registry",
+    "owner": "Gautam Katta",
+    "org": "Infrastructure",
+    "description": "Canonical service dependency graph for 10M+ entities across 5,000+ services",
+    "health_score": 96,
+    "status": "ON_TRACK",
+    "risk_tier": "LOW",
+    "start_date": "2025-12-06T23:24:51.085664",
+    "end_date": "2026-07-07T23:24:51.085664",
+    "milestones": [
+      {
+        "id": "P003-M01",
+        "name": "Exec Review",
+        "due_date": "2026-05-08T23:24:51.085664",
+        "status": "AT_RISK",
+        "owner": "SDE-III",
+        "completion_pct": 63
+      },
+      {
+        "id": "P003-M02",
+        "name": "Exec Review",
+        "due_date": "2026-05-20T23:24:51.085664",
+        "status": "AT_RISK",
+        "owner": "PM",
+        "completion_pct": 13
+      },
+      {
+        "id": "P003-M03",
+        "name": "PRD Approved",
+        "due_date": "2026-06-21T23:24:51.085664",
+        "status": "AT_RISK",
+        "owner": "SDE-II",
+        "completion_pct": 24
+      },
+      {
+        "id": "P003-M04",
+        "name": "PRD Approved",
+        "due_date": "2026-04-02T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "PM",
+        "completion_pct": 40
+      },
+      {
+        "id": "P003-M05",
+        "name": "Beta Launch",
+        "due_date": "2026-02-28T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "Eng Lead",
+        "completion_pct": 100
+      },
+      {
+        "id": "P003-M06",
+        "name": "Alpha Launch",
+        "due_date": "2026-02-03T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "PM",
+        "completion_pct": 100
+      }
+    ],
+    "risks": [
+      {
+        "id": "P003-R01",
+        "title": "Dependency on Team X",
+        "category": "Schedule",
+        "likelihood": "HIGH",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P003-R02",
+        "title": "Resource contention for GPU capacity",
+        "category": "Resource",
+        "likelihood": "MEDIUM",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      }
+    ],
+    "team_size": 32,
+    "orgs_involved": 11,
+    "services_impacted": 744,
+    "weekly_update": "Week ending Mar 22: Progress on track. 3 milestones completed this sprint.",
+    "budget_consumed_pct": 68
+  },
+  {
+    "id": "P004",
+    "name": "GPU Sharing Program",
+    "owner": "Gautam Katta",
+    "org": "ML Platform",
+    "description": "Multi-strategy GPU allocation reducing idle time by 80% across 50+ teams",
+    "health_score": 81,
+    "status": "ON_TRACK",
+    "risk_tier": "LOW",
+    "start_date": "2025-05-18T23:24:51.085664",
+    "end_date": "2027-01-07T23:24:51.085664",
+    "milestones": [
+      {
+        "id": "P004-M01",
+        "name": "PRD Approved",
+        "due_date": "2026-05-26T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-II",
+        "completion_pct": 63
+      },
+      {
+        "id": "P004-M02",
+        "name": "Pilot",
+        "due_date": "2026-03-09T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "SDE-III",
+        "completion_pct": 100
+      },
+      {
+        "id": "P004-M03",
+        "name": "Exec Review",
+        "due_date": "2026-03-07T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "PM",
+        "completion_pct": 100
+      },
+      {
+        "id": "P004-M04",
+        "name": "Rollout",
+        "due_date": "2025-12-28T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "SDE-II",
+        "completion_pct": 100
+      },
+      {
+        "id": "P004-M05",
+        "name": "Design Doc",
+        "due_date": "2026-01-11T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "Eng Lead",
+        "completion_pct": 100
+      },
+      {
+        "id": "P004-M06",
+        "name": "PRD Approved",
+        "due_date": "2026-06-30T23:24:51.085664",
+        "status": "AT_RISK",
+        "owner": "Eng Lead",
+        "completion_pct": 75
+      }
+    ],
+    "risks": [
+      {
+        "id": "P004-R01",
+        "title": "Key engineer leaving",
+        "category": "Resource",
+        "likelihood": "HIGH",
+        "impact": "MEDIUM",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P004-R02",
+        "title": "Dependency on Team X",
+        "category": "Schedule",
+        "likelihood": "HIGH",
+        "impact": "LOW",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      }
+    ],
+    "team_size": 14,
+    "orgs_involved": 12,
+    "services_impacted": 408,
+    "weekly_update": "Week ending Mar 22: Progress on track. 2 milestones completed this sprint.",
+    "budget_consumed_pct": 59
+  },
+  {
+    "id": "P005",
+    "name": "Alternate Availability",
+    "owner": "Gautam Katta",
+    "org": "Alexa",
+    "description": "Sub-30s rollback detection replacing 15-min industry-standard recovery",
+    "health_score": 86,
+    "status": "ON_TRACK",
+    "risk_tier": "LOW",
+    "start_date": "2025-04-26T23:24:51.085664",
+    "end_date": "2026-11-14T23:24:51.085664",
+    "milestones": [
+      {
+        "id": "P005-M01",
+        "name": "GA Launch",
+        "due_date": "2026-06-08T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-III",
+        "completion_pct": 21
+      },
+      {
+        "id": "P005-M02",
+        "name": "Beta Launch",
+        "due_date": "2026-05-07T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-III",
+        "completion_pct": 57
+      },
+      {
+        "id": "P005-M03",
+        "name": "Exec Review",
+        "due_date": "2026-07-05T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "TPM",
+        "completion_pct": 60
+      },
+      {
+        "id": "P005-M04",
+        "name": "GA Launch",
+        "due_date": "2026-05-02T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-II",
+        "completion_pct": 81
+      },
+      {
+        "id": "P005-M05",
+        "name": "PRD Approved",
+        "due_date": "2026-06-22T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-III",
+        "completion_pct": 23
+      }
+    ],
+    "risks": [
+      {
+        "id": "P005-R01",
+        "title": "Resource contention for GPU capacity",
+        "category": "Resource",
+        "likelihood": "MEDIUM",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P005-R02",
+        "title": "Regulatory approval pending",
+        "category": "Compliance",
+        "likelihood": "CRITICAL",
+        "impact": "LOW",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      }
+    ],
+    "team_size": 21,
+    "orgs_involved": 11,
+    "services_impacted": 653,
+    "weekly_update": "Week ending Mar 22: Progress on track. 3 milestones completed this sprint.",
+    "budget_consumed_pct": 68
+  },
+  {
+    "id": "P006",
+    "name": "Alexa+ Agentic Platform",
+    "owner": "Gautam Katta",
+    "org": "Alexa",
+    "description": "LLM quality framework: CPQR, ConvCPQR, hallucination detection at scale",
+    "health_score": 98,
+    "status": "ON_TRACK",
+    "risk_tier": "LOW",
+    "start_date": "2025-04-02T23:24:51.085664",
+    "end_date": "2026-05-22T23:24:51.085664",
+    "milestones": [
+      {
+        "id": "P006-M01",
+        "name": "Rollout",
+        "due_date": "2025-12-29T23:24:51.085664",
+        "status": "COMPLETE",
+        "owner": "Eng Lead",
+        "completion_pct": 100
+      },
+      {
+        "id": "P006-M02",
+        "name": "Alpha Launch",
+        "due_date": "2026-06-05T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-III",
+        "completion_pct": 30
+      },
+      {
+        "id": "P006-M03",
+        "name": "Design Doc",
+        "due_date": "2026-06-09T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "TPM",
+        "completion_pct": 84
+      },
+      {
+        "id": "P006-M04",
+        "name": "GA Launch",
+        "due_date": "2026-03-30T23:24:51.085664",
+        "status": "AT_RISK",
+        "owner": "Eng Lead",
+        "completion_pct": 56
+      },
+      {
+        "id": "P006-M05",
+        "name": "Design Doc",
+        "due_date": "2026-04-19T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "Eng Lead",
+        "completion_pct": 67
+      },
+      {
+        "id": "P006-M06",
+        "name": "Exec Review",
+        "due_date": "2026-07-03T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-II",
+        "completion_pct": 78
+      },
+      {
+        "id": "P006-M07",
+        "name": "Design Doc",
+        "due_date": "2026-07-21T23:24:51.085664",
+        "status": "AT_RISK",
+        "owner": "Eng Lead",
+        "completion_pct": 14
+      },
+      {
+        "id": "P006-M08",
+        "name": "Design Doc",
+        "due_date": "2026-03-30T23:24:51.085664",
+        "status": "ON_TRACK",
+        "owner": "SDE-III",
+        "completion_pct": 42
+      }
+    ],
+    "risks": [
+      {
+        "id": "P006-R01",
+        "title": "Resource contention for GPU capacity",
+        "category": "Resource",
+        "likelihood": "MEDIUM",
+        "impact": "LOW",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P006-R02",
+        "title": "Scope creep \u2014 requirements expanding",
+        "category": "Scope",
+        "likelihood": "MEDIUM",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P006-R03",
+        "title": "Dependency on Team X",
+        "category": "Schedule",
+        "likelihood": "HIGH",
+        "impact": "HIGH",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      },
+      {
+        "id": "P006-R04",
+        "title": "API partner integration delay",
+        "category": "External",
+        "likelihood": "HIGH",
+        "impact": "MEDIUM",
+        "mitigation": "Escalated to VP + buffer added to schedule",
+        "owner": "TPM"
+      }
+    ],
+    "team_size": 40,
+    "orgs_involved": 3,
+    "services_impacted": 197,
+    "weekly_update": "Week ending Mar 22: Progress on track. 3 milestones completed this sprint.",
+    "budget_consumed_pct": 60
+  }
+]
